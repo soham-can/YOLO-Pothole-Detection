@@ -1,0 +1,14 @@
+ultralytics==8.4.239
+streamlit==1.68.0
+torch==2.11.0
+torchvision==0.26.0
+opencv-python==5.1.0.95
+Pillow==13.0.0
+numpy==2.5.4
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+PyYAML==6.0.5
+tqdm==4.70.1
+jupyter==1.1.1
+ipykernel==7.4.0

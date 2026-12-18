@@ -1,0 +1,50 @@
+# Python Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset and Annotation Backups
+/Pothole Detection YOLOv8.v5i.yolov11/
+/annotation_backup/
+
+# Model Weights
+
+# Ignore all model checkpoints by default
+*.pt
+
+# Keep only the final trained model
+!/runs/
+!/runs/pothole_yolo11n_v1/
+!/runs/pothole_yolo11n_v1/weights/
+!/runs/pothole_yolo11n_v1/weights/best.pt
+
+# Training and Evaluation Outputs
+/runs/*
+
+# Keep the final model directory
+!/runs/pothole_yolo11n_v1/
+
+# Ignore everything inside the model directory
+/runs/pothole_yolo11n_v1/*
+
+# Allow the weights directory
+!/runs/pothole_yolo11n_v1/weights/
+
+# Ignore all weights except best.pt
+/runs/pothole_yolo11n_v1/weights/*
+!/runs/pothole_yolo11n_v1/weights/best.pt
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Temporary Files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
