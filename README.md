@@ -45,7 +45,7 @@ YOLO-Pothole-Detection/
 │   ├── detection-result.png
 │   ├── detection-details.png
 │   ├── training-results.png
-│   └── confusion-matrix.png
+│   └── confusion_matrix_normalized.png
 │
 ├── runs/
 │   └── pothole_yolo11n_v1/
