@@ -171,7 +171,7 @@ Evaluation was performed using an image size of 640 × 640 and a batch size of 8
 
 ### Confusion Matrix
 
-![Normalized Confusion Matrix](screenshots/confusion-matrix.png)
+![Normalized Confusion Matrix](screenshots/confusion_matrix_normalized.png)
 
 *Figure 2. Normalized confusion matrix showing the distribution of correct and incorrect model predictions on the test dataset.*
 
